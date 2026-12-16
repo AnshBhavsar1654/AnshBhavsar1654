@@ -1,7 +1,6 @@
 <h1 align="center">Ansh Bhavsar</h1>
 
 <p align="center">
-  <strong>Founding Engineer at Serin AI</strong><br/>
   <em>Building production-grade AI systems: LLM evaluation, RAG, and full-stack analytics platforms.</em>
 </p>
 
@@ -24,23 +23,6 @@ I build full-stack analytical platforms with **Next.js** and **FastAPI**, and I 
 | 🌱 **Learning** | MLOps, cloud-native AI, serving and scaling LLMs |
 | 🤝 **Open to collaborating on** | Open-source GenAI, RAG implementations, NLP tooling |
 | 📫 **Reach me** | [anshbhavsar164@gmail.com](mailto:anshbhavsar164@gmail.com) |
-
----
-
-## Experience
-
-| Role | Company |
-|---|---|
-| **Founding Engineer** | Serin AI |
-| LLM Engineering Intern | Serin AI |
-| Technical Intern | Pravi |
-| AI/ML Intern | Intech Creative Services |
-| Machine Learning Intern | Intech Creative Services |
-
-## Education
-
-**B.Tech in Computer Science** (Minor in Adaptive AI), Institute of Technology, Nirma University
-2022 – 2026 · CGPA **9.07**
 
 ---
 
