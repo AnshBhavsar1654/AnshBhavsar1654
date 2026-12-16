@@ -16,9 +16,7 @@
 
 ## About
 
-I'm a Founding Engineer at **Serin AI** and a Computer Science and Engineering graduate from **Nirma University**, with a minor in Adaptive AI.
-
-I work at the intersection of software engineering and artificial intelligence, building reliable full-stack systems, evaluating LLMs, and developing machine learning solutions. I'm particularly interested in what makes intelligent systems work beyond the prototype — evaluation, scalability, reliability, and observability.
+I'm a Founding Engineer at **Serin AI** who works at the intersection of software engineering and artificial intelligence, building reliable full-stack systems, evaluating LLMs, and developing machine learning solutions. I'm particularly interested in what makes intelligent systems work beyond the prototype including evaluation, scalability, reliability, and observability.
 
 Outside work, I enjoy building projects that combine theoretical machine learning with practical engineering and solve interesting real-world problems.
 
